@@ -1,0 +1,3 @@
+# Preserve audited byte hashes across Windows/macOS/Linux checkouts.
+* -text
+*.png binary

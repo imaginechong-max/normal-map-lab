@@ -1,0 +1,10 @@
+{
+  "source": "AwesomeTexture/src/engine/normal-worker.js",
+  "productionCommit": "5bd4607adbcab8dfaf9ac465ef59eb0fb49c396c",
+  "sha256": "5fe4fc9160fab5ad0ae9e9ac77144f56486207958c392b4f1288d0c20b15cef4",
+  "unchanged": true,
+  "competitorFilesCopied": false,
+  "rightsStatus": "OWNER_AUTHORIZED_MIT_COPYRIGHT_2026_AWESOMETEXTURE",
+  "reviewedProductionCommit": "cf1c3a045055b4dce5c6e35c59a42a52d1fcf289",
+  "reviewedProductionKernelUnchanged": true
+}

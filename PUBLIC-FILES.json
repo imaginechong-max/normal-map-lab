@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "status": "OWNER_AUTHORIZED_MIT_PUBLIC_RELEASE",
+  "self": "PUBLIC-FILES.json",
+  "selfExcludedFromHashes": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 91,
+      "sha256": "475db8d696c653ff3cae0df9359be6433cfe1bb0144c3e6197865c1d8278434a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "22b90e3145bcffd30c74776fc01d3e5f811bae1da26aef717be3cf2f39b2625a"
+    },
+    {
+      "path": "fixtures/periodic.png",
+      "bytes": 2040,
+      "sha256": "97de5e2aa7ce21146339e552b18a63140edaf289df7b51872c30ee026698faa6"
+    },
+    {
+      "path": "fixtures/ramp-x.png",
+      "bytes": 199,
+      "sha256": "143dd3c51d6dc807b2cee82f5449a0c5e8504adf054d9985d7a6f2092332300e"
+    },
+    {
+      "path": "fixtures/ramp-y.png",
+      "bytes": 185,
+      "sha256": "e87896336d3bf77bf2fbb52f4b92d74a07408d236e3654527f6c392fb4b34264"
+    },
+    {
+      "path": "generate.mjs",
+      "bytes": 1557,
+      "sha256": "922a7516bba8a481803258754fe762fdc5b7b327249e457081de62667d20980a"
+    },
+    {
+      "path": "KERNEL-PROVENANCE.json",
+      "bytes": 453,
+      "sha256": "8773edff6bb00eed098390e3dd2d4519c6f68cdd770e6053523897fc225a2fa9"
+    },
+    {
+      "path": "lib/harness.mjs",
+      "bytes": 1239,
+      "sha256": "dfa03336ae0f73169b22bb34ab9454ca06b950cf27e3daf092e1e6bfe04128a4"
+    },
+    {
+      "path": "lib/normal-worker.js",
+      "bytes": 4298,
+      "sha256": "5fe4fc9160fab5ad0ae9e9ac77144f56486207958c392b4f1288d0c20b15cef4"
+    },
+    {
+      "path": "lib/png.mjs",
+      "bytes": 841,
+      "sha256": "bc103252c0ab0f0d7d3d939dd7ec5925d492e2b438415f609df74e62ab1742d2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1072,
+      "sha256": "74a208e35b0ae1306a8ad691b3af9c7d4bc3c7abff9f324531628c36e2565986"
+    },
+    {
+      "path": "outputs/periodic-dx-wrap.png",
+      "bytes": 1398,
+      "sha256": "b82580b905ed1d4b7b305e17df7b84b6a8ad0a8dfe17c64aa481684021b7b35e"
+    },
+    {
+      "path": "outputs/periodic-gl-clamp.png",
+      "bytes": 1463,
+      "sha256": "8daf88c7813353df5ae324f788f9ec22fb09b8b4b9b96e543c67eab2e63cfdac"
+    },
+    {
+      "path": "outputs/periodic-gl-wrap.png",
+      "bytes": 1398,
+      "sha256": "6386c1fa29701a25177f737c82b1f43d6fd642b1ea27f3f3020d48b884b1aeb4"
+    },
+    {
+      "path": "outputs/ramp-x-dx-wrap.png",
+      "bytes": 119,
+      "sha256": "88b3dbd0270fbfeeaee55415d023852d2605df69629023b5390caf4154d96ec9"
+    },
+    {
+      "path": "outputs/ramp-x-gl-clamp.png",
+      "bytes": 117,
+      "sha256": "a0a4e2c6971b9f6a2eceecc47cc13c1bcd6210fa3e2af4684cd0b5657412af4f"
+    },
+    {
+      "path": "outputs/ramp-x-gl-wrap.png",
+      "bytes": 119,
+      "sha256": "af1ff3cfd09a987e02d3ff68b824c606771c766e8ef0e365ac9b7636a5f4806b"
+    },
+    {
+      "path": "outputs/ramp-y-dx-wrap.png",
+      "bytes": 127,
+      "sha256": "792ff5bfbc201c1cb0df0ba200e54684ec5274132b8144f34b9a1d57a2b3cd9f"
+    },
+    {
+      "path": "outputs/ramp-y-gl-clamp.png",
+      "bytes": 122,
+      "sha256": "4e77d13f3fe260d6f9db7642ec77a9cff7e2c8107f474dfd734c647d58e10023"
+    },
+    {
+      "path": "outputs/ramp-y-gl-wrap.png",
+      "bytes": 127,
+      "sha256": "5a8ec469fc2062adaee53a983b5c44ea0094ee9b6bc6a834b7db2d53decfeef2"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 296,
+      "sha256": "87d4aa5e9a5279c1aa2d9f367ec6f001bfdc93c61acdc52ff4a7da590362c9a0"
+    },
+    {
+      "path": "package.json",
+      "bytes": 438,
+      "sha256": "d213ba3f6dd8815c52017dbe4ddc28e0737af97b17e20b74d456b4dcc99a242a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6327,
+      "sha256": "47f50f983f0d7748233c459dd8afb5683dfca3c136e59f7707ebf8b00909e5c0"
+    },
+    {
+      "path": "RELEASE-CHECKLIST.md",
+      "bytes": 1032,
+      "sha256": "550d99411f1dbb2c90fbd5847ca7f88e41179424e08f9d33bd348eead90849bd"
+    },
+    {
+      "path": "RESULTS.json",
+      "bytes": 5560,
+      "sha256": "64695cacf27fdc6a330b0653153e6b05a63c4a833a0345377f41c238b7c0230e"
+    },
+    {
+      "path": "test/normal.test.mjs",
+      "bytes": 2138,
+      "sha256": "02f728663b2141adc8e8efd3acf36aea409d57c89fbd6acf68350df8fc13144d"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "bytes": 1469,
+      "sha256": "71847d2267fa4b7d0486d07b1437cb246f2650e835ca25c9c3dfe14179536f7e"
+    },
+    {
+      "path": "verify.mjs",
+      "bytes": 3112,
+      "sha256": "d222a65eae5e9eb852809451685cef6b08a3bb38a839c0488bf0cc1d462467f4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "awesometexture-normal-map-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible normal-map direction and periodic boundary sampling experiments",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "generate": "node generate.mjs",
+    "check": "npm test && npm run verify",
+    "verify": "node verify.mjs"
+  },
+  "license": "MIT"
+}

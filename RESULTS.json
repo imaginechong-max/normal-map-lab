@@ -1,0 +1,155 @@
+{
+  "scope": "Deterministic kernel experiments, not browser UI or3D render/physical material accuracy",
+  "files": [
+    {
+      "file": "fixtures/periodic.png",
+      "width": 64,
+      "height": 48,
+      "sha256": "97de5e2aa7ce21146339e552b18a63140edaf289df7b51872c30ee026698faa6",
+      "rgbaSha256": "7e811c926cd8cd782660e616cef80a8b39b8f8be17691a7d8e6bd694af12257a",
+      "origin": "Original deterministic fixture fromgenerate.mjs; not a photograph or measured height"
+    },
+    {
+      "file": "outputs/periodic-gl-clamp.png",
+      "width": 64,
+      "height": 48,
+      "sha256": "8daf88c7813353df5ae324f788f9ec22fb09b8b4b9b96e543c67eab2e63cfdac",
+      "rgbaSha256": "1af22b069684d10d532829dd1db1c0bd95636b127d08dd7957229c479376e688",
+      "inputSha256": "97de5e2aa7ce21146339e552b18a63140edaf289df7b51872c30ee026698faa6",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "opengl",
+        "tileable": false
+      }
+    },
+    {
+      "file": "outputs/periodic-gl-wrap.png",
+      "width": 64,
+      "height": 48,
+      "sha256": "6386c1fa29701a25177f737c82b1f43d6fd642b1ea27f3f3020d48b884b1aeb4",
+      "rgbaSha256": "ff0c7fcec5b53a18760330c07cc9798541205bcf4f21c7b730f49e89f8e7f6ae",
+      "inputSha256": "97de5e2aa7ce21146339e552b18a63140edaf289df7b51872c30ee026698faa6",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "opengl",
+        "tileable": true
+      }
+    },
+    {
+      "file": "outputs/periodic-dx-wrap.png",
+      "width": 64,
+      "height": 48,
+      "sha256": "b82580b905ed1d4b7b305e17df7b84b6a8ad0a8dfe17c64aa481684021b7b35e",
+      "rgbaSha256": "9dd6b3994a373e8db3f5ac84191181fdf2c9716a00ff1c5962c4822c3808d245",
+      "inputSha256": "97de5e2aa7ce21146339e552b18a63140edaf289df7b51872c30ee026698faa6",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "directx",
+        "tileable": true
+      }
+    },
+    {
+      "file": "fixtures/ramp-x.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "143dd3c51d6dc807b2cee82f5449a0c5e8504adf054d9985d7a6f2092332300e",
+      "rgbaSha256": "b8383768c176f21c685e53c232b3b3e5bbbbad13b5ba3bc613bac0a2f4446be0",
+      "origin": "Original deterministic fixture fromgenerate.mjs; not a photograph or measured height"
+    },
+    {
+      "file": "outputs/ramp-x-gl-clamp.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "a0a4e2c6971b9f6a2eceecc47cc13c1bcd6210fa3e2af4684cd0b5657412af4f",
+      "rgbaSha256": "3b955eadd43b66a99c7a35e2706990561b62e2cdc0e402516a4c0ef789ee60f2",
+      "inputSha256": "143dd3c51d6dc807b2cee82f5449a0c5e8504adf054d9985d7a6f2092332300e",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "opengl",
+        "tileable": false
+      }
+    },
+    {
+      "file": "outputs/ramp-x-gl-wrap.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "af1ff3cfd09a987e02d3ff68b824c606771c766e8ef0e365ac9b7636a5f4806b",
+      "rgbaSha256": "86bae69920c3dbf53e41704dd07a36dbaa919ac4eed98dc7076d2ba9622e4e9f",
+      "inputSha256": "143dd3c51d6dc807b2cee82f5449a0c5e8504adf054d9985d7a6f2092332300e",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "opengl",
+        "tileable": true
+      }
+    },
+    {
+      "file": "outputs/ramp-x-dx-wrap.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "88b3dbd0270fbfeeaee55415d023852d2605df69629023b5390caf4154d96ec9",
+      "rgbaSha256": "5bf9054c0b7a7819daaa33db22577dc6280fbfd145a2779d211d1f49e695b61c",
+      "inputSha256": "143dd3c51d6dc807b2cee82f5449a0c5e8504adf054d9985d7a6f2092332300e",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "directx",
+        "tileable": true
+      }
+    },
+    {
+      "file": "fixtures/ramp-y.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "e87896336d3bf77bf2fbb52f4b92d74a07408d236e3654527f6c392fb4b34264",
+      "rgbaSha256": "23cb9bcdb352405d45b9e8c48a1223205f079209b89c910f782f4f6e5e61b943",
+      "origin": "Original deterministic fixture fromgenerate.mjs; not a photograph or measured height"
+    },
+    {
+      "file": "outputs/ramp-y-gl-clamp.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "4e77d13f3fe260d6f9db7642ec77a9cff7e2c8107f474dfd734c647d58e10023",
+      "rgbaSha256": "9f6ab53f71e55230d46ec08a78f57450f53f65cd24ee2e99f499dc647675160f",
+      "inputSha256": "e87896336d3bf77bf2fbb52f4b92d74a07408d236e3654527f6c392fb4b34264",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "opengl",
+        "tileable": false
+      }
+    },
+    {
+      "file": "outputs/ramp-y-gl-wrap.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "5a8ec469fc2062adaee53a983b5c44ea0094ee9b6bc6a834b7db2d53decfeef2",
+      "rgbaSha256": "ff3601b79a79bf2bceaf344dd03b4f81826779a38d40f6a854a9b56e1a598499",
+      "inputSha256": "e87896336d3bf77bf2fbb52f4b92d74a07408d236e3654527f6c392fb4b34264",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "opengl",
+        "tileable": true
+      }
+    },
+    {
+      "file": "outputs/ramp-y-dx-wrap.png",
+      "width": 32,
+      "height": 24,
+      "sha256": "792ff5bfbc201c1cb0df0ba200e54684ec5274132b8144f34b9a1d57a2b3cd9f",
+      "rgbaSha256": "b48490e3f61b788b863a6b6057373d61a4b543826906155346627ea2c2b6e1c3",
+      "inputSha256": "e87896336d3bf77bf2fbb52f4b92d74a07408d236e3654527f6c392fb4b34264",
+      "params": {
+        "strength": 4,
+        "blur": 1,
+        "direction": "directx",
+        "tileable": true
+      }
+    }
+  ]
+}

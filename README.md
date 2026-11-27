@@ -37,6 +37,8 @@ Expected: **8 tests pass**, **12 PNGs verify**, generation reports **12 files / 
 | Parameters | Strength and smoothing cause pixel changes on an authored step input. |
 | Alpha/validation | Alpha is retained and invalid strength is rejected. |
 
+For the same-direction image-generation workflow, read the [OpenGL vs DirectX green-channel test](https://awesometexture.com/guides/opengl-vs-directx-normal-map/). To flip an **existing** normal PNG rather than regenerate it, use the separate [Channel Packer & Normal Flipper](https://awesometexture.com/channel-packer/). These online tools are optional; the lab tests above remain fully offline.
+
 Read [the assertions](test/normal.test.mjs) for exact conditions. Defaults: strength **4**, blur radius **1**, OpenGL, Tileable Sampling **off**. Generated examples use those defaults plus OpenGL/wrap and DirectX/wrap for each input. In the browser, blur is called Smoothing. [RESULTS.json](RESULTS.json) records parameters, dimensions, input links and file/RGBA hashes for every output.
 
 ## Inspect actual PNGs
@@ -62,6 +64,10 @@ The kernel estimates a height proxy from weighted RGB brightness, optionally app
 This describes **this generator**, not every application's convention. Photo color and illumination are not known geometry. Tileable Sampling cannot repair arbitrary source discontinuities, UV seams, mesh normals or material settings. These tests do not establish physical accuracy, superiority over competitors, or Blender/Unreal compatibility. No 3D render comparison is included.
 
 Related measured explanations: [green-channel experiment](https://awesometexture.com/guides/opengl-vs-directx-normal-map/) and [boundary-sampling limits](https://awesometexture.com/guides/normal-map-tileable-sampling-seams/).
+
+## Apply the boundary findings
+
+The [Tileable Sampling guide](https://awesometexture.com/guides/normal-map-tileable-sampling-seams/) explains when periodic sampling helps and why it does not repair mismatched source images, UVs, or model normals. To test your own image, open the [Normal Map Generator](https://awesometexture.com/normal-map-generator/); the [AwesomeTexture workspace](https://awesometexture.com/) also links the independent texture tools and paired workflow. The lab reports pixel assertions, not physical reconstruction accuracy or renderer compatibility.
 
 ## Provenance and license
 
